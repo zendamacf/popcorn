@@ -19,7 +19,7 @@
   "author": "Zach Lang <zach.d.lang@gmail.com>",
   "license": "MIT",
   "dependencies": {
-    "konva": "^10.7.0"
+    "konva": "^10.9.1"
   },
   "scripts": {
     "dev": "vite",
@@ -33,10 +33,10 @@
   },
   "devDependencies": {
     "@biomejs/biome": "2.5.15",
-    "@vitest/coverage-v8": "5.0.3",
+    "@vitest/coverage-v8": "5.0.5",
     "happy-dom": "^21.0.4",
     "typescript": "^7.0.2",
-    "vite": "^8.3.2",
-    "vitest": "5.0.3"
+    "vite": "^8.3.5",
+    "vitest": "5.0.5"
   }
 }
